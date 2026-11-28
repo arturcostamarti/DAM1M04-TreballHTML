@@ -152,3 +152,18 @@
     gap: 1rem;
     margin-top: .75rem;
 }
+
+.hite_cos p {
+    flex: 1 1 260px;
+}
+
+.hite_cos img {
+    flex: 1 1 260px;
+    max-width: 420px;
+    border-radius: var(--radio);
+    transition: transform var(--t);
+}
+
+.hite:hover .hite_cos img {
+    transform: scale(1.04);
+}
