@@ -187,7 +187,7 @@
     font-size:1.5rem;
     letter-spacing:.06em
 }
-#c1:checked ~ .diapositivas .d1,#c2:checked ~ .diapositivas .d2,#c3:checked ~ .diapositivas .d3 {
+#c1:checked ~ .diapositives .d1,#c2:checked ~ .diapositives .d2,#c3:checked ~ .diapositives .d3 {
     opacity:1;
     visibility:visible;
     transform:scale(1)
