@@ -152,3 +152,16 @@
     gap: 1rem;
     margin-top: .75rem;
 }
+
+/* Tasca 9 */
+/* Filtres tots, proxims, esgotats */
+#f-tots:checked ~ .pestanyes [for="f-tots"], #f-proxims:checked ~ .pestanyes [for="f-proxims"], #f-esgotats:checked ~ .pestanyes [for="f-esgotats"]{
+    background: var(--rojo);
+}
+#f-tots:focus-visible ~ .pestanyes [for="f-tots"], #f-proxims:focus-visible ~ .pestanyes [for="f-proxims"], #f-esgotats:focus-visible ~ .pestanyes [for="f-esgotats"]{
+    outline: 3px solid var(--blanco);
+    outline-offset: 3px;
+}
+#f-proxims:checked ~ .llista-concerts .esgotat, #f-esgotats:checked ~ .llista-concerts .disponible{
+    display: none;
+}
