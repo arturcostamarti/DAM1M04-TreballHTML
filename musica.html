@@ -37,78 +37,127 @@
      </nav>
     </header>
 
-    <main>
-        <section class="seccio">
-         <div class="container">
+    
+<main>
+    <section class="seccio">
+        <div class="container">
+
             <h1 class="titol-pagina">Música</h1>
-            <input class="control" type="radio" name="pestanya" id="p-albums" checked>
-            <input class="control" type="radio" name="pestanya" id="p-singles">
+
+            <!-- Botones de las pestañas -->
+            <input class="control" type="radio"
+                   name="pestanya" id="p-albums" checked>
+
+            <input class="control" type="radio"
+                   name="pestanya" id="p-singles">
+
             <div class="pestanyes">
                 <label for="p-albums">Álbumes</label>
                 <label for="p-singles">Singles</label>
-            </div>    
-            <div class="panel panel_albums targetes">
+            </div>
+
+            <!-- PANEL DE ÁLBUMES -->
+            <div class="panel panel--albums targetes">
+
                 <article class="targeta disc">
-                <div class="disc_portada"><img src="./imatges/agila.jpg" alt="Portada de Agila" width="600" height="600"></div>
-                <div class="targeta_cos">
-                <h3>Agila</h3>
-                <p class="secundari">1996</p>
-                <p>Uno de los discos más queridos por los seguidores, con temas como «Buscando una luna» </p>
-                </div>
-            </article>
-            <article class="targeta disc">
-                <div class="disc_portada"><img src="./imatges/Canciones prohibidas.jpg" alt="Portada de Canciones prohibidas" width="600" height="600"></div>
-                <div class="targeta_cos">
-                    <h3>Canciones prohibidas</h3>
-                    <p class="secundari">1998</p>
-                    <p>Álbum con temas de sus primeros años, grabados con un sonido más potente.</p>
-                </div>
-            </article>
-            <article class="targeta disc">
-                <div class="disc_portada"><img src="./imatges/yo, minoria absoluta.jpg" alt="Portada de Yo, minoría absoluta" width="600" height="600"></div>
-                <div class="targeta_cos">
-                    <h3>Yo, minoría absoluta</h3>
-                    <p class="secundari">2002</p>
-                    <p>Rock crudo y poético, con himnos como «Puta».</p>
-                </div>
-            </article>
-            <article class="targeta disc">
-                <div class="disc_portada"><img src="./imatges/la-ley-innata.png" alt="Portada de La ley innata" width="600" height="600"></div>
-                <div class="targeta_cos">
-                    <h3>La ley innata</h3>
-                    <p class="secundari">2008</p>
-                    <p>Disco ambicioso y de producción más cuidada.</p>
-                </div>
-            </article>
-            <article class="targeta disc">
-                <div class="disc_portada"><img src="imatges/Donde-estan-mis-amigos.png" alt="Portada de Dónde Están Mis Amigos" width="600" height="600"></div>
-                <div class="targeta_cos">
-                    <h3>Dónde Están Mis Amigos</h3>
-                    <p class="secundari">1993</p>
-                    <p>Uno de los mejores albumes de la banda con canciones iconicas como «Historias prohibidas».</p>
-                </div>
-            </article>
+                    <div class="disc_portada">
+                        <img src="./imatges/agila.jpg" alt="Portada de Agila">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Agila</h3>
+                        <p class="secundari">1996</p>
+                        <p>Uno de los discos más queridos por los seguidores, con temas como «Buscando una luna».</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="./imatges/Canciones prohibidas.jpg" alt="Portada de Canciones prohibidas">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Canciones prohibidas</h3>
+                        <p class="secundari">1998</p>
+                        <p>Álbum con temas de sus primeros años, grabados con un sonido más potente.</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="./imatges/yo, minoria absoluta.jpg" alt="Portada de Yo, minoría absoluta">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Yo, minoría absoluta</h3>
+                        <p class="secundari">2002</p>
+                        <p>Rock crudo y poético, con himnos como «Puta».</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="./imatges/la-ley-innata.png" alt="Portada de La ley innata">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>La ley innata</h3>
+                        <p class="secundari">2008</p>
+                        <p>Disco ambicioso y de producción más cuidada.</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="imatges/Donde-estan-mis-amigos.png" alt="Portada de Dónde están mis amigos">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Dónde están mis amigos</h3>
+                        <p class="secundari">1993</p>
+                        <p>Uno de los grandes álbumes de la banda.</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- PANEL DE SINGLES -->
+            <div class="panel panel--singles targetes">
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="img/single-1.svg" alt="Portada de So payaso">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Pedra</h3>
+                        <p class="secundari">1996</p>
+                        <p>Un clásico de Agila y habitual en cada concierto.</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="img/single-2.svg" alt="Portada de Standby">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Experiencias de un batracio</h3>
+                        <p class="secundari">2002</p>
+                        <p>.</p>
+                    </div>
+                </article>
+
+                <article class="targeta disc">
+                    <div class="disc_portada">
+                        <img src="img/single-3.svg" alt="Portada de Salir">
+                    </div>
+                    <div class="targeta_cos">
+                        <h3>Que Borde era mi balle</h3>
+                        <p class="secundari">2002</p>
+                        <p>Una canción de las más reconocibles de su etapa media.</p>
+                    </div>
+                </article>
+
+            </div>
+
         </div>
-         </div>
-        </section>
-        <div class="panel panel--singles tarjetas">
-        <article class="tarjeta disco">
-            <div class="disco__portada"><img src="img/single-1.svg" alt="Portada de So payaso" width="600" height="600"></div>
-            <div class="tarjeta__cuerpo">
-                <h3>So payaso</h3>
-                <p class="secundario">1996</p>
-                <p>Un clásico de Agila y habitual en cada concierto.</p>
-        </div>
-    </article>
-    <article class="tarjeta disco">
-        <div class="disco__portada"><img src="img/single-2.svg" alt="Portada de Standby" width="600" height="600"></div>
-        <div class="tarjeta__cuerpo">
-          <h3>Standby</h3>
-          <p class="secundario">2002</p>
-          <p>Tema de Yo, minoría absoluta, de los más coreados.</p>
-        </div>
-      </article>
-    </main>
+    </section>
+</main>
+
     <footer class="pie">
         <div class="container pie_contenido">
             <ul class="redes">

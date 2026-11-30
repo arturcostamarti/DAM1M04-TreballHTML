@@ -1,0 +1,12 @@
+@media (min-width:800px){.hamburguesa{display:none}
+    .menu{width:auto;max-height:none;overflow:visible}
+    .menu ul{flex-direction:row;padding:0}
+    .menu a{border-left:0;border-bottom:4px solid transparent;padding:.7rem 1rem}
+    .menu a.activo{border-bottom-color:var(--rojo2)}
+    .copyright{flex:1}
+    .seccion{padding:5rem 0}
+}
+@media (max-width:480px){
+  .concierto .boton{width:100%}
+  .concierto__fecha{flex-direction:row;gap:.6rem}
+}

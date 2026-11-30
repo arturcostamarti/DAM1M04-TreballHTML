@@ -17,3 +17,12 @@
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+.panel {
+    display: none;
+}
+#p-albums:checked ~ .panel--albums {
+    display: flex;
+}
+#p-singles:checked ~ .panel--singles {
+    display: flex;
+}
