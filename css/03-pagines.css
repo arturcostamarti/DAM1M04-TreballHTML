@@ -153,6 +153,108 @@
     margin-top: .75rem;
 }
 
+.hite_cos p {
+    flex: 1 1 260px;
+}
+
+.hite_cos img {
+    flex: 1 1 260px;
+    max-width: 420px;
+    border-radius: var(--radio);
+    transition: transform var(--t);
+}
+
+.hite:hover .hite_cos img {
+    transform: scale(1.04);
+}
+
+/* Carrusel */
+
+.carrusel {
+    max-width: 1060px;
+    margin-inline: auto;
+}
+
+.diapositives {
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: var(--radio);
+    background: var(--gris);
+}
+
+.diapositiva {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.08);
+    transition: opacity .8s ease, transform .8s ease, visibility .8s;
+}
+
+.diapositiva img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.diapositiva figcaption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: .6rem 1.2rem;
+    background: var(--rojo);
+    font-family: var(--titulos);
+    font-size: 1.5rem;
+    letter-spacing: .006em;
+}
+
+#c1:checked ~ .diapositives .d1,#c2:checked ~ .diapositives .d2,#c3:checked ~ .diapositives .d3 {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.punts {
+    display:flex;
+    justify-content: center;
+    gap: .25rem;
+    margin-top: .5rem;
+}
+
+.punts label {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.punts label::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--rojo2);
+    border-radius: 50%;
+    transition: background var(--t), transform var(--t);
+}
+
+.punts label:hover::after {
+    transform: scale(1.3);
+}
+
+#c1:checked ~ .punts label:nth-child(1)::after,#c2:checked ~ .punts label:nth-child(2)::after,#c3:checked ~ .punts label:nth-child(3)::after {
+    background:var(--rojo2)
+}
+
+#c1:focus-visible ~ .punts label:nth-child(1),#c2:focus-visible ~ .punts label:nth-child(2),#c3:focus-visible ~ .punts label:nth-child(3) {
+    outline:3px solid var(--blanco)
+}
+
 .diapositives {
     position: relative;
     aspect-ratio: 16/9;
