@@ -38,7 +38,7 @@ a:hover,a:focus-visible{color:var(--blanco)}
 .titol-pagina{margin-bottom:2rem;font-size:clamp(2.6rem,8vw,4.5rem);color:var(--rojo2)}
 .titol-seccio{margin-bottom:2rem;padding-left:1rem;border-left:6px solid var(--rojo)}
 .text-ampli{max-width:65ch;margin-bottom:2rem}
-.secundario{color:var(--cemento)}
+.secundari{color:var(--cemento)}
 
 
 /* Botón */
@@ -50,7 +50,7 @@ a:hover,a:focus-visible{color:var(--blanco)}
 .targetes>.targeta{flex:1 1 260px}
 .targeta{background:var(--gris);border-bottom:3px solid var(--rojo);border-radius:var(--radio);overflow:hidden;transition:transform var(--t),box-shadow var(--t),border-color var(--t)}
 .targeta:hover{transform:translateY(-6px);border-color:var(--rojo2);box-shadow:0 12px 24px rgba(0,0,0,.5)}
-.targeta__cos{padding:1.25rem}
+.targeta_cos{padding:1.25rem}
 .seccio--alt .targeta{background:var(--negro)}
 
 /* Pestañas / filtros (se usan en Tasca 7 y 9) */
