@@ -41,14 +41,17 @@
          <div class="container">
             <h1 class="titol-pagina">Concerts</h1>
             <p class="secundari text-ampli">Dates i recintes ficticis</p>
-    
-    
- 
- 
- 
- 
- 
- 
+            
+            <input class="control" type="radio" name="filtre" id="f-tots" checked>
+            <input class="control" type="radio" name="filtre" id="f-proxims">
+            <input class="control" type="radio" name="filtre" id="f-esgotats">
+            <div class="pestanyes">
+                <label for="f-tots">Tots</label>
+                <label for="f-proxims">Pròxims</label>
+                <label for="f-esgotats">Esgotats</label>
+            </div>
+
+         
  
         <div class="llista-concerts">
             <!-- Concert a Madrid (Entrades disponibles)-->
@@ -66,19 +69,19 @@
             <!-- Concert a Bilbao (Entrades disponibles)-->
              <article class="targeta concert disponible">
                 <div class="concert_data"><span>05</span>FEB 2027</div>
-                <div class="conecrt_info"><h3>Bilbao</h3><p>BEC</p><p class="estat">Entrades disponibles</p></div>
+                <div class="concert_info"><h3>Bilbao</h3><p>BEC</p><p class="estat">Entrades disponibles</p></div>
                 <a class="boto" href="#">Comprar entrades</a>
              </article>
             <!-- Concert a Valencia (Esgotat)-->
              <article class="targeta concert esgotat">
                 <div class="concert_data"><span>19</span>FEB 2027</div>
-                <div class="conert_info"><h3>València</h3><p>Roig Arena</p><p class="estat">Esgotat</p></div>
+                <div class="concert_info"><h3>València</h3><p>Roig Arena</p><p class="estat">Esgotat</p></div>
                 <a class="boto" href="#" aria-disabled="true" tabindex="-1">Esgotat</a>
              </article>
             <!-- Concert a Sevilla (Entrades disponibles)-->
              <article class="targeta concert disponible">
                 <div class="concert_data"><span>12</span>MAR 2027</div>
-                <div class="concert_info"><h3>Sevilla</h3><p>Estadio de La Cartuja</p><p class="estar">Entrades disponibles</p></div>
+                <div class="concert_info"><h3>Sevilla</h3><p>Estadio de La Cartuja</p><p class="estat">Entrades disponibles</p></div>
                 <a class="boto" href="#">Comprar entrades</a>
              </article>
             <!-- Concert a Plasencia (Entrades disponibles)-->
@@ -88,11 +91,12 @@
                 <a class="boto" href="#">Comprar entrades</a>
              </article>
         </div>
-        </section>
         </div>
+        </section>
+        
     </main>
     <footer class="pie">
-        <div class="container pie__contenido">
+        <div class="container pie_contenido">
             <ul class="redes">
                 <li><a href="https://www.instagram.com/extremoduro_oficial/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
                 <li><a href="https://www.tiktok.com/tag/extremoduro?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></li>
