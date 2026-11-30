@@ -165,3 +165,43 @@
 #f-proxims:checked ~ .llista-concerts .esgotat, #f-esgotats:checked ~ .llista-concerts .disponible{
     display: none;
 }
+/* Targetes concert */
+.llista-concerts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.concert {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1 1 440px;
+    gap: 1.25rem;
+    padding: 1.25rem;
+}
+
+.concert_data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 90px;
+    font-family: var(--titulos);
+    font-size: 1.25rem;
+    letter-spacing: .06em;
+    color: var(--rojo2);
+}
+
+.concert_data span{
+    font-size: 3rem;
+    line-height: 1;
+    color: var(--blanco);
+}
+
+.concert_info {
+    flex: 1 1 160px;
+}
+
+.estat {
+    font-weight: 700;
+}
