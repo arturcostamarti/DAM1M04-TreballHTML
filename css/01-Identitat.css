@@ -10,7 +10,7 @@ img{height:auto}
 .seccio{padding:3.5rem 0}
 .seccio--alt{background:var(--gris)}
 /* Controles checkbox/radio: invisibles pero accesibles con teclado */
-.control{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.control{position:fixed;opacity:0;width:1px;height:1px;pointer-events:none}
 
 /* Tasca 3 */
 
