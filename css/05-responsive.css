@@ -1,12 +1,27 @@
-@media (min-width:800px){.hamburguesa{display:none}
+@media (min-width:800px){
+    .hamburguesa{display:none}
     .menu{width:auto;max-height:none;overflow:visible}
     .menu ul{flex-direction:row;padding:0}
     .menu a{border-left:0;border-bottom:4px solid transparent;padding:.7rem 1rem}
     .menu a.actiu{border-bottom-color:var(--rojo2)}
     .copyright{flex:1}
     .seccio{padding:5rem 0}
+
+    /* añadido */
+    .hero{
+        aspect-ratio:509 / 365;
+        min-height:420px;
+    }
 }
 @media (max-width:480px){
   .concert .boto{width:100%}
   .concert_data{flex-direction:row;gap:.6rem}
+  .hero {
+    aspect-ratio: 509 / 365;
+    min-height: 420px;
+  }
+  .hero_contingut { padding-top: 2rem; padding-bottom: 2rem; }
+  .hero_lema { font-size: 1.1rem; }
+  .promo_portada { box-shadow: 6px 6px 0 var(--rojo); }
+
 }
