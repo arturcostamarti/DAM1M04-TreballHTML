@@ -1,0 +1,28 @@
+@keyframes pulso{0%,100%{transform:scale(1);opacity:.7}50%{transform:scale(1.25);opacity:1}}     
+@keyframes ecualizar{from{transform:scaleY(.15)}to{transform:scaleY(1)}}                         
+@keyframes aparecer{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}      
+
+.hero__brillo{animation:pulso 6s ease-in-out infinite}
+.ecualizador rect{animation:ecualizar .9s ease-in-out infinite alternate}
+.ecualizador rect:nth-child(2n){animation-delay:-.3s}
+.ecualizador rect:nth-child(3n){animation-delay:-.6s}
+.ecualizador rect:nth-child(5n){animation-delay:-.45s;animation-duration:.6s}
+.panel,.concierto{animation:aparecer .5s ease backwards}
+
+#anim-toggle:checked ~ main .hero__brillo,
+#anim-toggle:checked ~ main .ecualizador rect{animation-play-state:paused}
+@supports (animation-timeline:view()){
+  .revelar{animation:aparecer linear backwards;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+.panel {
+    display: none;
+}
+#p-albums:checked ~ .panel--albums {
+    display: flex;
+}
+#p-singles:checked ~ .panel--singles {
+    display: flex;
+}
