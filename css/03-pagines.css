@@ -3,8 +3,7 @@
     position: relative;
     display: flex;
     align-items: center;
-    aspect-ratio: 509 / 365;   
-    min-height: 420px;         
+    min-height: 480px;
     overflow: hidden;
 }
 .hero_fons {
@@ -12,15 +11,16 @@
     top: 0; left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;         
-    opacity: .5
+    object-fit: cover;
+    object-position: center top;   
+    opacity: .5;
 }
 .hero_brillo {
     position:absolute;
     top:-20vmax;
     left:-20vmax;
     width:70vmax;
-    height:70vmax;
+    height:70vmax;  
     border-radius:50%;
     background:radial-gradient(circle,rgba(179,58,58,.55),transparent 65%)
 }
