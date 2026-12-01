@@ -1,18 +1,19 @@
 /* Hero */
 .hero {
-    position:relative;
-    display:flex;
-    align-items:center;
-    min-height:85vh;
-    overflow:hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    aspect-ratio: 509 / 365;   
+    min-height: 420px;         
+    overflow: hidden;
 }
 .hero_fons {
-    position:absolute;
-    top:0;left:0;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    opacity:.5
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+    opacity: .5
 }
 .hero_brillo {
     position:absolute;
