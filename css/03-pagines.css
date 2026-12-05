@@ -167,7 +167,9 @@
 
 .hite_cos img {
     flex: 1 1 260px;
-    max-width: 420px;
+    min-width: 0;
+    width: 100%;
+    max-width: min(420px, 100%);
     border-radius: var(--radio);
     transition: transform var(--t);
 }

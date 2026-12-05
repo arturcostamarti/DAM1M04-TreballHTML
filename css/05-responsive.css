@@ -7,21 +7,28 @@
     .copyright{flex:1}
     .seccio{padding:5rem 0}
 
-    /* añadido */
+    /* Ordenador: sin cambios */
     .hero{
         aspect-ratio:509 / 365;
         min-height:420px;
     }
 }
-@media (max-width:480px){
-  .concert .boto{width:100%}
-  .concert_data{flex-direction:row;gap:.6rem}
-  .hero {
-    aspect-ratio: 509 / 365;
-    min-height: 420px;
-  }
-  .hero_contingut { padding-top: 2rem; padding-bottom: 2rem; }
-  .hero_lema { font-size: 1.1rem; }
-  .promo_portada { box-shadow: 6px 6px 0 var(--rojo); }
 
+/* Móvil y tablet: la foto sigue de fondo, a todo el hero */
+@media (max-width:799px){
+    .hero{aspect-ratio:auto;min-height:520px}
+    .hero_fons{
+        object-fit:cover;
+        object-position:65% top;   /* mueve este % para elegir qué parte de la foto se ve */
+    }
+}
+
+@media (max-width:480px){
+    .concert .boto{width:100%}
+    .concert_data{flex-direction:row;gap:.6rem}
+    .hero_contingut{padding-top:2rem;padding-bottom:2rem}
+    .hero_lema{font-size:1.1rem}
+    .promo_portada{box-shadow:6px 6px 0 var(--rojo)}
+    .equalitzador{width:100px;margin-top:1rem}
+    .interruptor{margin-top:.5rem}
 }
