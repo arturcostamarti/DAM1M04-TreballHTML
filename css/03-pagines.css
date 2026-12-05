@@ -325,10 +325,10 @@
     pointer-events: none;
 }
 .contacte{display:flex;flex-wrap:wrap;gap:2.5rem}
-.contacte__info,.formulario{flex:1 1 320px}
-.contacte__info h2{margin-bottom:1rem}
-.contacte__info p{margin-bottom:.6rem}
-.contacte__info i{
+.contacte_info,.formulari{flex:1 1 320px}
+.contacte_info h2{margin-bottom:1rem}
+.contacte_info p{margin-bottom:.6rem}
+.contacte_info i{
     width:1.5rem;
     color:var(--rojo2)
 }
@@ -362,7 +362,7 @@
     color:var(--rojo2)
 }
 .camp input:not(:placeholder-shown):invalid ~ .ayuda,.camp textarea:not(:placeholder-shown):invalid ~ .ayuda{display:block}
-.contenedor {
+.container {
   width: min(90%, 1100px);
   margin-inline: auto;
 }

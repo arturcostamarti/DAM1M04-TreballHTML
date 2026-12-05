@@ -37,57 +37,60 @@
     </header>
 
     <main>
-        <section class="seccion">
-  <div class="contenedor">
-    <h1 class="titulo-pagina">Contacte</h1>
+        <section class="seccio">
+  <div class="container">
+    <h1 class="titol-pagina">Contacte</h1>
     <div class="contacte">
 
-      <div class="contacte__info">
-        <h2>Escríbenos</h2>
+      <div class="contacte_info">
+        <h2>Escriu-nos</h2>
         <p><i class="fa-solid fa-location-dot"></i> Calle Extremadura 12, 10600 Plasencia (Cáceres)</p>
         <p><i class="fa-solid fa-phone"></i> <a href="tel:+34600123456">+34 600 123 456</a></p>
         <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contacto@extremoduro-web.example">contacto@extremoduro-web.example</a></p>
         <iframe class="mapa" title="Mapa de Plasencia" src="https://www.google.com/maps?q=Plasencia,+C%C3%A1ceres&amp;output=embed" width="100%" height="300" loading="lazy"></iframe>
       </div>
 
-      <form class="formulario" action="#" method="post">
+      <form class="formulari" action="#" method="post">
 
         <div class="camp">
-          <label for="nombre">Nombre</label>
+          <label for="nombre">Nom</label>
           <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ' ]{2,50}">
-          <small class="ayuda">Usa solo letras, entre 2 y 50 caracteres.</small>
+          <small class="ayuda">Utilitza només lletres, entre 2 i 50 caràcters.</small>
         </div>
 
         <div class="camp">
-          <label for="telefono">Teléfono</label>
+          <label for="telefono">Telèfon</label>
           <input type="tel" id="telefono" name="telefono" placeholder="600123456" required pattern="(\+34 ?)?[6-9][0-9]{8}">
-          <small class="ayuda">Escribe 9 dígitos que empiecen por 6, 7, 8 o 9.</small>
+          <small class="ayuda">Escriu 9 dígits que comencin per 6, 7, 8 o 9. </small>
+          </small>
         </div>
 
         <div class="camp">
-          <label for="correo">Correo electrónico</label>
+          <label for="correo">Correu electrònic</label>
           <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required>
-          <small class="ayuda">Escribe un correo válido, como nombre@correo.com.</small>
+          <small class="ayuda">Escriu un correu vàlid, com nom@correu.com.
+          </small>
         </div>
 
         <div class="camp">
-          <label for="motivo">Motivo de contacte</label>
+          <label for="motivo">Motiu de contacte</label>
           <select id="motivo" name="motivo" required>
-            <option value="">Elige un motivo</option>
-            <option>Contratación</option>
+            <option value="">Tria un motiu</option>
+            <option>Contratació</option>
             <option>Prensa</option>
             <option>Merchandising</option>
-            <option>Otro</option>
+            <option>Altre</option>
           </select>
         </div>
 
         <div class="camp">
-          <label for="mensaje">Mensaje</label>
+          <label for="mensaje">Missatge</label>
           <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué necesitas" required minlength="10"></textarea>
-          <small class="ayuda">El mensaje debe tener al menos 10 caracteres.</small>
+          <small class="ayuda">El missatge ha de tenir com a mínim 10 caràcters.
+          </small>
         </div>
 
-        <button class="boton" type="submit">Enviar mensaje</button>
+        <button class="boto" type="submit">Enviar missatge</button>
       </form>
     </div>
   </div>
