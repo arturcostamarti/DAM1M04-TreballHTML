@@ -17,6 +17,7 @@
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+/*css musica albums */
 .panel {
     display: none;
 }
