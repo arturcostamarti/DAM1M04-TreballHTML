@@ -7,7 +7,6 @@
     .copyright{flex:1}
     .seccio{padding:5rem 0}
 
-    /* Ordenador: sin cambios */
     .hero{
         aspect-ratio:509 / 365;
         min-height:420px;
@@ -19,7 +18,7 @@
     .hero{aspect-ratio:auto;min-height:520px}
     .hero_fons{
         object-fit:cover;
-        object-position:65% top;   /* mueve este % para elegir qué parte de la foto se ve */
+        object-position:65% top;   
     }
 }
 
